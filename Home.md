@@ -13,10 +13,10 @@ Additionally, the application will manage students and which subjects each stude
 
 ## Documents
 
-* [Use Cases](../HomeschoolTracker.wiki/UseCases.md)
+* [Use Cases](./Use-Cases)
 * [User Personas](https://github.com/amajor/HomeschoolTracker/projects/1)
-* [User Stories](../HomeschoolTracker.wiki/UserStories.md)
-* [Structure Ideas](./docs/Structure)
+* [User Stories](./User-Stories)
+* [Structure Ideas](./Structure)
 
 ## Planning & Development
 The java code will reside in this repository.
