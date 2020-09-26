@@ -1,4 +1,4 @@
-**[Wiki Home](./Home.md)**
+**[Wiki Home](./Home)**
 
 ***
 
