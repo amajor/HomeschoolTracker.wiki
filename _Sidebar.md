@@ -10,8 +10,6 @@
 
 **[Design Patterns](./Patterns)**
 
-**[Structure Ideas](./Structure)**
-
 ***
 
 **[Kanban](https://github.com/amajor/HomeschoolTracker/projects/2)**
