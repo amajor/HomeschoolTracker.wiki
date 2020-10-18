@@ -16,9 +16,10 @@ Additionally, the application will manage students and which subjects each stude
 * [Use Cases](./Use-Cases)
 * [User Personas](https://github.com/amajor/HomeschoolTracker/projects/1)
 * [User Stories](./User-Stories)
-* [Structure Ideas](./Structure)
+* [Design Patterns](./Patterns)
 
 ## Planning & Development
 The java code will reside in this repository.
 
 * [Kanban Board](https://github.com/amajor/HomeschoolTracker/projects/2)
+* [Early Structure Ideas](./Structure)
