@@ -8,6 +8,8 @@
 
 **[User Stories](./User-Stories)**
 
+**[Design Patterns](./Patterns)**
+
 **[Structure Ideas](./Structure)**
 
 ***

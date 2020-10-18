@@ -1,5 +1,7 @@
 ## Class & Object Structure
 
+These are early ideas for the program structure.
+
 ### Parent
 A “Parent” has many “Students.”
 
@@ -14,7 +16,7 @@ A “Student” has many “Subjects.”
 A “Subject” has many “Lessons.”
 
 ![SubbjectClass](images/Subject.png)
- 
+
 ### Lesson
 A “Lesson” has many “Materials.”
 
