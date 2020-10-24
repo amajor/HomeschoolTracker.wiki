@@ -28,4 +28,4 @@ The java code will reside in this repository.
 * [Week 5 - Project Update](docs/Week5_ProjectUpdate_HomeschoolTracker.pdf) (pdf)
 * [Week 6 - Project Update](docs/Week6_ProjectUpdate_HomeschoolTracker.pdf) (pdf)
 * [Week 7 - Project Update](docs/Week7_ProjectUpdate_HomeschoolTracker.pdf) (pdf)
-* [Week 8 - Final Project Reflection](docs/Week8_ProjectReflection_AlisonMajor.pdf) (pdf)
+* [Week 8 - Final Project Reflection](docs/Week8_ProjectReflection_HomeschoolTracker.pdf) (pdf)
