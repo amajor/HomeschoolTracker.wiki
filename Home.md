@@ -11,6 +11,22 @@ whether or not they have been completed.
 
 Additionally, the application will manage students and which subjects each student has.
 
+### Initialized Application
+
+By running [App.java](https://github.com/amajor/HomeschoolTracker/blob/master/src/main/java/homeschooltracker/App.java), the application will initialize with a parent and students, loaded with subjects, lessons, and materials.
+
+![InitializedApplication](images/InitializedApplication.png)
+
+### Using the Application
+
+If the parent prepares materials needed for a lesson, they can click on the appropriate task. This then adds the task to the student's task list as it is now ready to be completed.
+
+If a student completes a task, the task moves to the parent's grading section for that student.
+
+Once the parent clicks on a task in the grading section, the task no longer appears on the application frame, as it has been handled in all stages necessary.
+
+![StateChangedTasks](images/StateChangedTasks.png)
+
 ## Documents
 
 * [Use Cases](./Use-Cases)
